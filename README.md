@@ -1,7 +1,7 @@
 <div align="center">
   <h1 align="center">🕯️ MONSTROPOLY 🕯️</h1>
   <p align="center">
-    <strong>A visceral gothic horror reimagining of the classic property-trading ritual.</strong>
+    <strong>A visceral gothic horror reimagining of the classic property-trading game.</strong>
   </p>
   
   <p align="center">
